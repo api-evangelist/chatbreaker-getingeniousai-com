@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ChatBreaker provides continuous red‑team testing for AI chatbots, offering over 40 attack techniques to evaluate guardrails and safety. Built by Ingenious AI, the platform lets developers run automated jailbreak, prompt‑injection and business‑logic attacks in a sandbox, delivering a guardrail score and detailed remediation guidance. It targets enterprises seeking to secure conversational agents against adversarial prompts.
+ChatBreaker, built by Ingenious AI, offers a comprehensive red‑team testing platform for AI chatbots. It provides over 40 attack techniques—including jailbreak, prompt‑injection, and business‑logic attacks—delivered through an automated sandbox environment. Enterprises can evaluate guardrails, obtain a guardrail score, and receive detailed remediation guidance to secure conversational agents against adversarial prompts. The service targets developers and security teams aiming to protect chatbot interactions from malicious inputs and ensure robust safety measures across deployments.
 
 **Areas:** AI Red Teaming · Chatbot Security · Penetration Testing · Automated Testing · Security Score · Canary Trap
 
@@ -123,16 +123,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 38.8** — thin · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 36.9** — thin · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
+| Discoverability | 76.8 |
 | Contract quality | 0.0 |
 | Contract governance | 65.5 |
-| Operational transparency | 10.5 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 30.2 |
-| Access clarity | 73.2 |
+| Access clarity | 59.1 |
 
 **Agent readiness 16.1** — agent-aware
 
